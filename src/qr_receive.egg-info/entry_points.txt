@@ -1,0 +1,2 @@
+[console_scripts]
+qr-receive = qr_receive:main

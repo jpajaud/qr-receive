@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/qr_receive/__init__.py
+src/qr_receive/cli.py
+src/qr_receive.egg-info/PKG-INFO
+src/qr_receive.egg-info/SOURCES.txt
+src/qr_receive.egg-info/dependency_links.txt
+src/qr_receive.egg-info/entry_points.txt
+src/qr_receive.egg-info/requires.txt
+src/qr_receive.egg-info/top_level.txt

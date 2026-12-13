@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qr-receive"
+version = "0.1.0"
+description = "Show a QR code in the terminal to receive a photo or file from your phone over the local network."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Jon Pajaud" }
+]
+dependencies = [
+    "qrcode>=7.0",
+]
+
+[project.scripts]
+qr-receive = "qr_receive:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
